@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/n8nmora-stack/n8nmora-stack/784043eed7f738a03c3132d821e743fa97313a45/photo_2025-12-19_19-45-42.jpg" width="100%">
+</p>
 # Hi there, I'm [mora] 👋
 ### 🤖 AI Automation & No-Code Architect
 
